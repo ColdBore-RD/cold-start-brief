@@ -474,6 +474,8 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 Cold Bore R&D. Questions, bugs and ideas: [GitHub issues](https://github.com/ColdBore-RD/cold-start-brief/issues).
 
+- Website: [coldborerd.com](https://coldborerd.com/)
+- Write-up: [Cold Start Brief: let the cheaper model write the handoff](https://coldborerd.com/log/cold-start-brief/)
 - Instagram: [@coldbore_rd](https://www.instagram.com/coldbore_rd/)
 
 Project link: [https://github.com/ColdBore-RD/cold-start-brief](https://github.com/ColdBore-RD/cold-start-brief)
